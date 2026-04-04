@@ -9,11 +9,11 @@
 
 ## 🚀 About Me
 
-- 🎓 B.Tech @ **Keshav Memorial Institute of Technology** (CGPA: **8.7**) :contentReference[oaicite:0]{index=0}  
+- 🎓 B.Tech @ **Keshav Memorial Institute of Technology** (CGPA: **8.7**)   
 - 💻 Full Stack Developer focused on **scalable backend systems & APIs**  
-- 🤖 Built **ML-powered applications** improving engagement by **35%** :contentReference[oaicite:1]{index=1}  
-- ⚡ Engineered APIs handling **5K+ daily requests with 25% latency improvement** :contentReference[oaicite:2]{index=2}  
-- 🧠 Solved **100+ DSA problems** across platforms :contentReference[oaicite:3]{index=3}  
+- 🤖 Built **ML-powered applications** improving engagement by **35%** 
+- ⚡ Engineered APIs handling **5K+ daily requests with 25% latency improvement**     
+- 🧠 Solved **100+ DSA problems** across platforms 
 - ☁️ Experience deploying production apps using **AWS & Render**  
 - 📫 Reach me: **fayazmohammed9985@gmail.com**
 
