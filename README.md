@@ -165,17 +165,30 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/Fayazmohammed9985">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="#">
+  <a href="https://www.linkedin.com/in/fayazmohammed9985913379" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
   &nbsp;&nbsp;
-  <a href="#">
-    <img src="https://skillicons.dev/icons?i=twitter" />
+  <a href="https://github.com/Fayazmohammed9985" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" />
   </a>
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/u/Fayaz9985/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="40" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/profile/fayazmohammed991" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/hackerrank.svg" width="40" />
+  </a>
+</p>
+
+---
+
+## 📬 Contact Info
+
+<p align="center">
+  📧 <b>Email:</b> fayazmohammed9985@gmail.com <br>
+  📱 <b>Phone:</b> +91 9985913379
 </p>
 
 ---
