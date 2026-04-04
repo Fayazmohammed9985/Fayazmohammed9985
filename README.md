@@ -195,13 +195,9 @@
   </a>
 </p>
 
----
-
-## 📬 Contact Info
-
 <p align="center">
-  📧 <b>Email:</b> fayazmohammed9985@gmail.com <br>
-  📱 <b>Phone:</b> +91 9985913379
+  📧 <b>Email:</b> <a href="mailto:fayazmohammed9985@gmail.com">fayazmohammed9985@gmail.com</a> &nbsp;|&nbsp;
+  📱 <b>Phone:</b> <a href="tel:+919985913379">+91 9985913379</a>
 </p>
 
 ---
