@@ -210,29 +210,27 @@
 ![GitHub Contributor Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fayazmohammed9985&theme=tokyonight)
 ---
 
-## 🌐 Connect With Me
+## 🌐 Connect with Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/fayazmohammed9985913379" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  &nbsp;&nbsp;
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="32" />
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Fayazmohammed9985" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-  &nbsp;&nbsp;
+    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="32" />
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://leetcode.com/u/Fayaz9985/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="40" />
-  </a>
-  &nbsp;&nbsp;
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" width="32" />
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.hackerrank.com/profile/fayazmohammed991" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/hackerrank.svg" width="40" />
+    <img src="https://cdn.worldvectorlogo.com/logos/hackerrank.svg" width="32" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:fayazmohammed9985@gmail.com">
+    <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" width="32" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="tel:+919985913379">
+    <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" width="32" />
   </a>
-</p>
-
-<p align="center">
-  📧 <b>Email:</b> <a href="mailto:fayazmohammed9985@gmail.com">fayazmohammed9985@gmail.com</a> &nbsp;|&nbsp;
-  📱 <b>Phone:</b> <a href="tel:+919985913379">+91 9985913379</a>
 </p>
 
 ---
