@@ -145,21 +145,34 @@
 - 📘 **Web Developer Bootcamp 2026 – Udemy (Colt Steele)**  
 
 ---
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy-ryo-ma.vercel.app/?username=Fayazmohammed9985&theme=tokyonight&row=1&margin-w=15&margin-h=15" />
+</p>
+
+---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Fayazmohammed9985&show_icons=true&theme=tokyonight&count_private=true" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Fayazmohammed9985&show_icons=true&theme=tokyonight&hide_border=false&count_private=true&include_all_commits=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Fayazmohammed9985&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Fayazmohammed9985&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fayazmohammed9985&theme=react-dark" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Fayazmohammed9985&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fayazmohammed9985&theme=react-dark&hide_border=false&area=true&custom_title=Contribution%20Graph" alt="GitHub Activity Graph" />
+</p>
+
+## 📊 GitHub Contributor Statistics
+![GitHub Contributor Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fayazmohammed9985&theme=tokyonight)
 ---
 
 ## 🌐 Connect With Me
