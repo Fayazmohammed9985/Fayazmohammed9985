@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack Developer | AI & ML Enthusiast | Backend Engineer | Problem Solver</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+(MERN+%2B+Python);AI+%26+ML+Builder;Backend+Engineer+(Scalable+Systems);100%2B+DSA+Problems+Solved;Building+Real-World+Impactful+Projects;Always+Learning+🚀" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+%26+ML+Builder;Backend+Engineer+(Scalable+Systems);100%2B+DSA+Problems+Solved;Building+Real-World+Impactful+Projects;Always+Learning+🚀" />
 </p>
 
 ---
