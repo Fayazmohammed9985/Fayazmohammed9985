@@ -1,1 +1,185 @@
-"# Fayazmohammed9985" 
+<h1 align="center">Hi 👋, I'm Mohammed Fayaz</h1>
+<h3 align="center">Full-Stack Developer | AI & ML Enthusiast | Backend Engineer | Problem Solver</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+(MERN+%2B+Python);AI+%26+ML+Builder;Backend+Engineer+(Scalable+Systems);100%2B+DSA+Problems+Solved;Building+Real-World+Impactful+Projects;Always+Learning+🚀" />
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🎓 B.Tech @ **Keshav Memorial Institute of Technology** (CGPA: **8.7**) :contentReference[oaicite:0]{index=0}  
+- 💻 Full Stack Developer focused on **scalable backend systems & APIs**  
+- 🤖 Built **ML-powered applications** improving engagement by **35%** :contentReference[oaicite:1]{index=1}  
+- ⚡ Engineered APIs handling **5K+ daily requests with 25% latency improvement** :contentReference[oaicite:2]{index=2}  
+- 🧠 Solved **100+ DSA problems** across platforms :contentReference[oaicite:3]{index=3}  
+- ☁️ Experience deploying production apps using **AWS & Render**  
+- 📫 Reach me: **fayazmohammed9985@gmail.com**
+
+---
+
+## 🌟 Featured Projects
+
+### 🏕️ CampHunt
+**Full-Stack Campground Management Platform**  
+- Supports **1000+ listings & concurrent users**  
+- Secure authentication (JWT/session-based)  
+- Handles **5000+ API requests/day**  
+- Improved performance & engagement  
+
+🔗 https://github.com/Fayazmohammed9985/CampHunt
+
+---
+
+### 🧠 NeuroNudge
+**Emotion-Based Adaptive Learning System**  
+- ML-based emotion detection using **OpenCV**  
+- Improved accuracy by **35%**  
+- Adaptive learning workflows → **+25% retention**  
+- Real-time dashboards with **Power BI**  
+
+🔗 https://github.com/Fayazmohammed9985/NeuroNudge
+
+---
+
+### 🛒 Ration Connect
+**Smart Public Distribution System Platform**  
+- Digital ration management system  
+- Focus on accessibility & efficiency  
+- Backend-driven architecture for scalability  
+
+🔗 https://github.com/Fayazmohammed9985/ration-connect
+
+---
+
+### 💬 KAIchat
+**Real-Time Chat Application**  
+- Interactive messaging system  
+- Clean frontend + backend integration  
+
+🔗 https://github.com/Fayazmohammed9985/KAIchat
+
+---
+
+### 📝 TodoList React
+**Task Management App (React)**  
+- Clean UI + component-based architecture  
+- State management & CRUD operations  
+
+🔗 https://github.com/Fayazmohammed9985/TodoList-React-Basic
+
+---
+
+### 🛍️ Amazon Clone
+**Frontend E-commerce UI Clone**  
+- Built using HTML/CSS  
+- Pixel-perfect UI replication  
+
+🔗 https://github.com/Fayazmohammed9985/amazonclone
+
+---
+
+### 💻 Java Programs
+**DSA & Core Java Practice**  
+- Covers problem-solving & OOP concepts  
+
+🔗 https://github.com/Fayazmohammed9985/java-programs
+
+---
+
+### 🎯 Frontend Interview Repo
+**Frontend Interview Preparation**  
+- Covers real-world frontend problems  
+
+🔗 https://github.com/Fayazmohammed9985/Frontend-Interview
+
+---
+
+## 🧠 Tech Stack
+
+### 💻 Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+</p>
+
+### ⚙️ Frameworks & Libraries
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi" />
+</p>
+
+### 🗄️ Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
+</p>
+
+### ☁️ Tools & Platforms
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,aws" />
+</p>
+
+---
+
+## 📊 Core Strengths
+
+- 🔧 Backend Engineering (APIs, scalability, optimization)
+- ⚡ Performance tuning & system design
+- 🤖 AI/ML integration in real-world apps
+- 🌐 Full-stack MERN + Python ecosystem
+- 📈 Data-driven decision making (Power BI, Analytics)
+
+---
+
+## 🏆 Achievements
+
+- 🚀 Built scalable apps handling **5K+ daily users**
+- 📊 Improved system performance by **25–30%**
+- 🤖 Developed ML systems improving accuracy by **35%**
+- 💡 Delivered multiple production-ready full-stack apps
+
+---
+
+## 📜 Certifications
+
+- 🏅 **Software Engineer Intern – HackerRank**  
+- 📘 **Web Developer Bootcamp 2026 – Udemy (Colt Steele)**  
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Fayazmohammed9985&show_icons=true&theme=tokyonight&count_private=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Fayazmohammed9985&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fayazmohammed9985&theme=react-dark" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Fayazmohammed9985">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="#">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="#">
+    <img src="https://skillicons.dev/icons?i=twitter" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ⭐ Building scalable systems + AI-powered products that solve real problems
+</p>
